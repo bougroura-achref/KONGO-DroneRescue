@@ -1,0 +1,52 @@
+{
+  "threads": 32,
+  "weights": [
+    "policy.pt"
+  ],
+  "segments": {
+    "checkpoints": [
+      "ckpt/01.pt",
+      "ckpt/02.pt",
+      "ckpt/03.pt",
+      "ckpt/04.pt",
+      "ckpt/05.pt",
+      "ckpt/06.pt",
+      "ckpt/07.pt",
+      "ckpt/08.pt",
+      "ckpt/09.pt",
+      "ckpt/10.pt",
+      "ckpt/11.pt",
+      "ckpt/12.pt",
+      "ckpt/13.pt",
+      "ckpt/14.pt",
+      "ckpt/15.pt",
+      "ckpt/16.pt",
+      "ckpt/17.pt",
+      "ckpt/18.pt"
+    ],
+    "first": [
+      "seg.py",
+      "first",
+      "--out",
+      "{out}"
+    ],
+    "resume": [
+      "seg.py",
+      "resume",
+      "--start",
+      "{start}",
+      "--segment",
+      "{index}",
+      "--out",
+      "{out}"
+    ],
+    "export": [
+      "seg.py",
+      "export",
+      "--ckpt",
+      "{ckpt}",
+      "--out",
+      "{out}"
+    ]
+  }
+}

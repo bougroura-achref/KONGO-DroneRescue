@@ -1,0 +1,9 @@
+{"name": "init8", "seed": 6161, "iqm": 31.91, "standard": 43.52, "large": 27.09, "inferno": 23.37, "blackout": 38.4, "crashes": 61, "episodes": 1000}
+{"name": "srv_s18", "seed": 6161, "iqm": 32.93, "standard": 44.2, "large": 28.96, "inferno": 23.02, "blackout": 41.16, "crashes": 41, "episodes": 1000}
+{"name": "agent", "seed": 6161, "iqm": 32.24, "standard": 44.39, "large": 27.71, "inferno": 22.22, "blackout": 39.03, "crashes": 53, "episodes": 1000}
+{"name": "soup_S", "seed": 6161, "iqm": 32.95, "standard": 43.94, "large": 28.72, "inferno": 23.01, "blackout": 41.08, "crashes": 43, "episodes": 1000}
+{"name": "ens16_SL", "seed": 6161, "iqm": 32.45, "standard": 43.13, "large": 28.62, "inferno": 22.54, "blackout": 39.53, "crashes": 47, "episodes": 1000}
+{"name": "ens16_RL", "seed": 6161, "iqm": 32.95, "standard": 43.67, "large": 29.34, "inferno": 23.2, "blackout": 40.27, "crashes": 45, "episodes": 1000}
+{"name": "agent", "seed": 6161, "iqm": 32.68, "standard": 44.37, "large": 28.86, "inferno": 22.6, "blackout": 40.21, "crashes": 32, "episodes": 1000}
+{"name": "chkS", "seed": 6161, "iqm": 36.54, "standard": 48.93, "large": 34.02, "inferno": 25.25, "blackout": 41.38, "crashes": 0, "episodes": 100}
+{"name": "agent", "seed": 6161, "iqm": 32.77, "standard": 42.98, "large": 29.44, "inferno": 23.25, "blackout": 39.99, "crashes": 46, "episodes": 1000}

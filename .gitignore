@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+cache/
+runs/
+runs_ppo/
+ckpt/
+*.npz
+.venv/
+dronerescue/
+docs/

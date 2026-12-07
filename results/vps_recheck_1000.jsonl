@@ -1,0 +1,6 @@
+{"name": "init", "seed": 5151, "n": 1000, "iqm": 33.66, "standard": 45.62, "large": 30.64, "inferno": 21.44, "blackout": 40.49, "crashes": 51, "episodes": 1000}
+{"name": "s14", "seed": 5151, "n": 1000, "iqm": 33.55, "standard": 44.02, "large": 30.72, "inferno": 20.93, "blackout": 40.49, "crashes": 42, "episodes": 1000}
+{"name": "s11", "seed": 5151, "n": 1000, "iqm": 33.46, "standard": 44.52, "large": 30.1, "inferno": 21.13, "blackout": 41.39, "crashes": 46, "episodes": 1000}
+{"name": "s18", "seed": 5151, "n": 1000, "iqm": 33.97, "standard": 44.96, "large": 30.4, "inferno": 20.37, "blackout": 41.23, "crashes": 31, "episodes": 1000}
+{"name": "s04", "seed": 5151, "n": 1000, "iqm": 33.44, "standard": 44.94, "large": 30.1, "inferno": 20.75, "blackout": 40.97, "crashes": 48, "episodes": 1000}
+{"name": "s12", "seed": 5151, "n": 1000, "iqm": 34.01, "standard": 44.41, "large": 30.75, "inferno": 20.72, "blackout": 42.03, "crashes": 38, "episodes": 1000}
